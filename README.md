@@ -50,5 +50,3 @@ Matching cm/360 makes big turns identical, but FOV changes how fast small flicks
 ## Source and licence
 
 Factors from the [GCS Cheats sensitivity converter](https://gcscheats.com/tools/sensitivity-converter/). Code under the MIT licence; data under CC BY 4.0, please credit GCS Cheats with a link.
-
-Disclosure: GCS Cheats also sells game cheats. These tools are free and need no account.
