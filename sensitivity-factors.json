@@ -1,0 +1,92 @@
+{
+  "source": "https://gcscheats.com/tools/sensitivity-converter/",
+  "note": "Multiply a Counter-Strike 2 sensitivity by 'from_cs2' to get the equivalent sensitivity in that game at the same mouse DPI. Divide to go the other way.",
+  "cs2_yaw_degrees_per_count": 0.022,
+  "games": [
+    {
+      "id": "counter-strike-2",
+      "name": "Counter-Strike 2",
+      "from_cs2": 1
+    },
+    {
+      "id": "cs-go",
+      "name": "CS:GO",
+      "from_cs2": 1
+    },
+    {
+      "id": "apex-legends",
+      "name": "Apex Legends",
+      "from_cs2": 1
+    },
+    {
+      "id": "quake-champions",
+      "name": "Quake Champions",
+      "from_cs2": 1
+    },
+    {
+      "id": "team-fortress-2",
+      "name": "Team Fortress 2",
+      "from_cs2": 1
+    },
+    {
+      "id": "left-4-dead-2",
+      "name": "Left 4 Dead 2",
+      "from_cs2": 1
+    },
+    {
+      "id": "titanfall-2",
+      "name": "Titanfall 2",
+      "from_cs2": 1
+    },
+    {
+      "id": "fortnite-x-axis-percent",
+      "name": "Fortnite (X-axis %)",
+      "from_cs2": 3.96
+    },
+    {
+      "id": "overwatch-2",
+      "name": "Overwatch 2",
+      "from_cs2": 3.333
+    },
+    {
+      "id": "call-of-duty-mw-warzone",
+      "name": "Call of Duty (MW/Warzone)",
+      "from_cs2": 3.333
+    },
+    {
+      "id": "marvel-rivals",
+      "name": "Marvel Rivals",
+      "from_cs2": 1.257
+    },
+    {
+      "id": "rainbow-six-siege",
+      "name": "Rainbow Six Siege",
+      "from_cs2": 3.84
+    },
+    {
+      "id": "the-finals",
+      "name": "The Finals",
+      "from_cs2": 22
+    },
+    {
+      "id": "escape-from-tarkov",
+      "name": "Escape from Tarkov",
+      "from_cs2": 0.176
+    },
+    {
+      "id": "deadlock",
+      "name": "Deadlock",
+      "from_cs2": 0.5
+    },
+    {
+      "id": "insurgency-sandstorm",
+      "name": "Insurgency: Sandstorm",
+      "from_cs2": 0.157
+    },
+    {
+      "id": "hunt-showdown-1896",
+      "name": "Hunt: Showdown 1896 (Default)",
+      "from_cs2": 0.512
+    }
+  ]
+}
